@@ -1,0 +1,188 @@
+[
+ {
+  "scene": "hook",
+  "pre": 0.8,
+  "lines": [
+   [
+    "Period pain that makes you miss school is worth telling a doctor about.",
+    0.5
+   ],
+   [
+    "But in a short appointment, it hurts a lot is easy to brush off as normal cramps.",
+    0.35
+   ],
+   [
+    "Even by the person saying it.",
+    1.0
+   ]
+  ]
+ },
+ {
+  "scene": "title",
+  "pre": 0.3,
+  "lines": [
+   [
+    "This is Not Just Cramps.",
+    0.3
+   ],
+   [
+    "It is a small daily log that turns a few weeks of notes into one page a doctor can read in a minute.",
+    0.35
+   ],
+   [
+    "And it never leaves your device.",
+    0.8
+   ]
+  ]
+ },
+ {
+  "scene": "log",
+  "pre": 0.3,
+  "lines": [
+   [
+    "Logging a day takes about twenty seconds.",
+    0.4
+   ],
+   [
+    "How much bleeding.",
+    0.5
+   ],
+   [
+    "The worst pain, from zero to ten. Every number has words, so an eight means you could only lie down.",
+    0.6
+   ],
+   [
+    "Where it hurt, and what the pain stopped you doing.",
+    1.2
+   ],
+   [
+    "What you tried, and whether it actually helped.",
+    1.6
+   ],
+   [
+    "And one line in your own words.",
+    2.2
+   ]
+  ]
+ },
+ {
+  "scene": "pattern",
+  "pre": 0.3,
+  "lines": [
+   [
+    "For this demo, I will load three made up periods.",
+    0.6
+   ],
+   [
+    "The pattern view lines up every period on its first day of bleeding.",
+    0.4
+   ],
+   [
+    "The columns on the left are the days before it started.",
+    0.5
+   ],
+   [
+    "Here, pain of four or more shows up before the bleeding, in all three periods.",
+    0.5
+   ],
+   [
+    "The dots mark days when the pain made someone miss something.",
+    0.9
+   ]
+  ]
+ },
+ {
+  "scene": "note",
+  "pre": 0.3,
+  "lines": [
+   [
+    "The doctor note turns all of that into one page.",
+    0.3
+   ],
+   [
+    "No guesses. Just counts.",
+    0.5
+   ],
+   [
+    "Six school days missed.",
+    0.3
+   ],
+   [
+    "Ibuprofen taken on thirteen days, and it helped a lot only once.",
+    0.6
+   ],
+   [
+    "Then the pattern, a few quotes in their own words, and the questions they want to ask.",
+    0.6
+   ],
+   [
+    "Print it, or save it as a PDF.",
+    0.9
+   ]
+  ]
+ },
+ {
+  "scene": "questions",
+  "pre": 0.3,
+  "lines": [
+   [
+    "Before printing, you can add a name and edit the questions,",
+    0.3
+   ],
+   [
+    "so the things you meant to ask do not get forgotten in the room.",
+    1.0
+   ]
+  ]
+ },
+ {
+  "scene": "privacy",
+  "pre": 0.3,
+  "lines": [
+   [
+    "Period data can be sensitive, so there is no account and no server.",
+    0.4
+   ],
+   [
+    "The site's security policy tells the browser to block every network request the page makes.",
+    0.5
+   ],
+   [
+    "You can save a backup file, or delete everything.",
+    0.9
+   ]
+  ]
+ },
+ {
+  "scene": "phone",
+  "pre": 0.3,
+  "lines": [
+   [
+    "It works on a phone too.",
+    0.3
+   ],
+   [
+    "That matters, because a bad day is usually spent lying down.",
+    1.0
+   ]
+  ]
+ },
+ {
+  "scene": "close",
+  "pre": 0.3,
+  "lines": [
+   [
+    "Not Just Cramps does not diagnose anything.",
+    0.3
+   ],
+   [
+    "It makes period pain harder to wave away.",
+    0.6
+   ],
+   [
+    "Built for the Women's Health and Wellness track by Aayush Shah, with help from Claude Code.",
+    1.6
+   ]
+  ]
+ }
+]

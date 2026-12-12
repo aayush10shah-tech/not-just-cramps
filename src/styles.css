@@ -105,6 +105,7 @@ button:disabled { opacity: 0.45; cursor: default; }
   .med { grid-template-columns: 1fr 1fr; }
   .grid td { width: 26px; height: 34px; }
   .note { padding: 18px; }
+  .grid { display: block; overflow-x: auto; max-width: 100%; }
 }
 @media print {
   @page { margin: 14mm; }
